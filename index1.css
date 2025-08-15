@@ -1,0 +1,84 @@
+body{
+  background-image: url("../../data/../../data/4506f997-218d-406d-8ff8-e58ca67f8f1b.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.username,
+.password{
+  background-color: #eee;
+  background-size: 100% 100%;
+  border: 10px solid #eee;
+  border-radius:  7px;
+  font-size: 20px;
+  outline: none;
+  font-size: 25px;
+  text-align: center;
+  outline: none;
+  width: 250px;
+  height: 50px;
+  margin: 10px 20px 10px 20px;
+}
+.username:focus{  
+  border: 5px solid skyblue;
+  border-radius: 7px;
+}
+.password:focus{
+    border: 5px solid skyblue;
+  border-radius: 7px;
+}
+.sys2,
+.std2,
+.stf2{
+  color: red;
+opacity: 0.5;
+}
+.form{
+  background-color: #fdfdfd; 
+  background-size: 100% 100%;
+  background-position: center bottom;
+  border: 10px solid royalblue;
+  border-radius: 40px;
+  text-align: center;
+  text-transform: capitalize;
+  margin-top: 57%;
+}
+.blogin{
+  background-color: royalblue;
+  color: white;
+  font-size: 25px;
+  background-size: 100% 100%;
+  border: 10px solid  royalblue;
+  border-radius: 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  text-transform: capitalize;
+}
+.h1{
+  text-transform: uppercase;
+  color: royalblue;
+  text-align: center;
+}
+.forget{
+  width: fit-content;
+  color: lightseagreen;
+  border-top: 3px solid lightseagreen;
+  text-align: center;
+  text-decoration: none;
+  
+}
+.myname{
+  color: turquoise;
+  font-size: 15px;
+  margin-top: 35px;
+  margin-bottom: 15px;
+}
+.desi{
+  color: red;
+  font-size: 20px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+  text-align: center;
+}
